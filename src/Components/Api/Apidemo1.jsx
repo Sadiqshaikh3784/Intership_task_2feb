@@ -1,11 +1,11 @@
 import axios from 'axios'
-import React, { useState } from 'react'
+import { useState } from 'react'
 
 export const Apidemo1 = () => {
 
     const [message, setmessage] = useState("")
     const [users, setusers] = useState([])
-    const [number, setnumber] = useState("")
+   
 
     const getUsers = async () => {
 
@@ -14,6 +14,7 @@ export const Apidemo1 = () => {
 
         setmessage(response.data.message)
         setusers(response.data.data)
+    
 
        
     }
@@ -66,3 +67,4 @@ export const Apidemo1 = () => {
         </>
     )
 }
+export default Apidemo1;

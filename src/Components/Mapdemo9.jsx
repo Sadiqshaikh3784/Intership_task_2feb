@@ -17,7 +17,7 @@ export const Mapdemo9 = () => {
             <div><h1>Mapdemo9</h1></div>
             <div>
 
-<table border="2" >
+<table border="2">
 <thead>
     <tr>
         <th>ID</th>

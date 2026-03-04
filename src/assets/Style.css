@@ -11,11 +11,11 @@ justify-content: space-around;
     display: flex;
     gap: 35px;
     position: relative;
-    left: 150px;
+    left: -40px;
 }
 .navh1{
     position: relative;
-    right: 150px;
+    right: -40px;
 }
 
 
@@ -34,9 +34,13 @@ justify-content: space-around;
   top: 30px;
   background: white;
   padding: 10px;
-  display: flex;
+  display: none;
   flex-direction: column;
   min-width: 120px;
+  align-items: center;
+}
+.dropdown:hover .dropdown-menu {
+  display: flex;
 }
 
 .dropdown-menu a {
@@ -47,4 +51,5 @@ justify-content: space-around;
   height: 50%;
   width: 50%;
 }
+
 

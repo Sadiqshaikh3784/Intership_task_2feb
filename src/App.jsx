@@ -1,6 +1,5 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
+//import reactLogo from './assets/react.svg'
+//import viteLogo from '/vite.svg'
 import './App.css'
 import './assets/Style.css'
 import { BrowserRouter, Routes, Route } from "react-router-dom";
@@ -24,21 +23,26 @@ import { Team3 } from './Components/Team3'
 import { Team4 } from './Components/Team4'
 import Navbar from './Components/Navbar'
 import { Apidemo1 } from './Components/Api/Apidemo1'
-
-
-
+import { Formp } from './Components/Formp'
+import { Moviedetail } from './Components/Api/Moviedetail'
+import { Movielist } from './Components/Api/Movielist'
+import ApiDemo3 from './Components/Api/Apidemo3';
 
 function App() {
-  const [count, setCount] = useState(0)
+
 
   return (
     <>
-   
-     
-     <BrowserRouter >
-     <Navbar />
+
+
+      <BrowserRouter >
+
+        <Navbar />
+
+
         <Routes>
-          <Route path="/" element={<Apidemo1 />} />
+          <Route path='/' element={<Formp />} />
+          <Route path="/Apidemo1" element={<Apidemo1 />} />
           <Route path="/mapdemo1" element={<Mapdemo1 />} />
           <Route path="/mapdemo2" element={<Mapdemo2 />} />
           <Route path="/mapdemo3" element={<Mapdemo3 />} />
@@ -57,15 +61,13 @@ function App() {
           <Route path="/Team2" element={<Team2 />} />
           <Route path="/Team3" element={<Team3 />} />
           <Route path="/Team4" element={<Team4 />} />
-          
+          <Route path='/movie/:id' element={<Moviedetail />} />
+          <Route path='/imdb' element={<Movielist />} />
+          <Route path='/Apidemo3' element={<ApiDemo3 />} />
+
         </Routes>
 
-        </BrowserRouter>
-
-    
-
-
-
+      </BrowserRouter>
     </>
   )
 }
